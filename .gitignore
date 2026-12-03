@@ -1,0 +1,7 @@
+node_modules/
+*.tgz
+.plugin-market-cache/
+.DS_Store
+docs-ref/
+_asar_extract.py
+_vis_probe.py

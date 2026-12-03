@@ -1,0 +1,77 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Tony333222 DSH plugins",
+    "zh": "Tony333222 的 DSH 插件"
+  },
+  "description": {
+    "en": "Plugins published by Tony333222 for DeepSeek Harness.",
+    "zh": "Tony333222 发布给 DeepSeek Harness 的插件。"
+  },
+  "metadata": {
+    "categories": {
+      "integration": {
+        "title": {
+          "en": "Integration",
+          "zh": "集成"
+        }
+      }
+    },
+    "labels": {
+      "memos": {
+        "title": {
+          "en": "Memos",
+          "zh": "Memos"
+        }
+      },
+      "markdown": {
+        "title": {
+          "en": "Markdown",
+          "zh": "Markdown"
+        }
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "dsh-memos-publish",
+      "title": {
+        "en": "Memos",
+        "zh": "Memos 直送"
+      },
+      "description": {
+        "en": "Publish Markdown documents from the conversation to a self-hosted Memos instance: a 「Memos」 button on every delivered-file card, a document-preview toolbar button, and the memos_send agent tool.",
+        "zh": "把对话里生成的 Markdown 文档发布为自托管 Memos 备忘录：交付文件卡片上的「Memos」按钮、侧边栏文档预览工具栏按钮，以及同能力的 Agent 工具 memos_send。"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSI+CiAgPHJlY3QgeD0iMi41IiB5PSIzLjUiIHdpZHRoPSIxNSIgaGVpZ2h0PSIxNyIgcng9IjMuNSIgc3Ryb2tlPSIjM2I4MmY2IiBzdHJva2Utd2lkdGg9IjEuNyIvPgogIDxwYXRoIGQ9Ik02LjUgOC41aDdNNi41IDEyaDdNNi41IDE1LjVoNCIgc3Ryb2tlPSIjM2I4MmY2IiBzdHJva2Utd2lkdGg9IjEuNyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgPHBhdGggZD0iTTE0LjQgMTguNmw2LjktMTEuMi00LjcgMS45LTEuOSA0LjctMC4zIDQuNloiIGZpbGw9IiMzYjgyZjYiLz4KPC9zdmc+Cg==",
+      "author": "Tony333222",
+      "homepage": "https://www.npmjs.com/package/dsh-memos-publish",
+      "metadata": {
+        "category": "integration",
+        "keywords": [
+          "dsh-plugin",
+          "dsh",
+          "deepseek-harness",
+          "memos",
+          "markdown"
+        ],
+        "labels": [
+          "memos",
+          "markdown"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.3",
+          "publishTimestamp": 1764800000,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0"
+          }
+        }
+      ]
+    }
+  ]
+}

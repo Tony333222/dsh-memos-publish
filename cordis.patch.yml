@@ -1,0 +1,21 @@
+# dsh-memos-publish bundle patch: inserts one dual-face plugin row.
+#
+# The Host half (exports ".") runs in the host process and owns the
+# /api/memos.* routes and the `memos_send` agent tool. The browser half
+# (exports "./client", declared by dsh.client) adds the per-file button in the
+# conversation's delivered-file card, the document-preview toolbar button and
+# the settings section.
+#
+# Connection settings live in this row's `config` (endpoint, token reference,
+# API mode, default visibility). The token itself is never stored here:
+# `tokenRef` names a DSH credential reference, so the value stays in the
+# deployment's credential store.
+- insert:
+    - id: dsh-memos-publish
+      name: 'dsh-memos-publish'
+      config:
+        endpoint: ''
+        tokenRef: MEMOS_API_TOKEN
+        apiMode: auto
+        visibility: PRIVATE
+        timeoutMs: 15000

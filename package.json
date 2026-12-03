@@ -1,0 +1,63 @@
+{
+  "name": "dsh-memos-publish",
+  "version": "0.1.3",
+  "keywords": [
+    "dsh-plugin",
+    "dsh",
+    "deepseek-harness",
+    "memos",
+    "markdown"
+  ],
+  "type": "module",
+  "license": "MIT",
+  "author": "Tony333222",
+  "homepage": "https://github.com/Tony333222/dsh-memos-publish#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Tony333222/dsh-memos-publish.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "dsh": ">=0.2.0"
+  },
+  "description": "Memos 直送：把 DSH 对话中生成的 Markdown 文档发布为自托管 Memos 备忘录。交付文件卡片上的「Memos」按钮、侧边栏文档工具栏按钮，以及一个同能力的 Agent 工具（memos_send）。",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "images",
+    "screenshots.json",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "index": "node scripts/build-index.mjs",
+    "pack": "npm pack"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-deliverables",
+        "@deepseek-ai/dsh-client-ui-sidebar-documentpreview",
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  },
+  "peerDependencies": {
+    "react": "^18.2.0"
+  }
+}

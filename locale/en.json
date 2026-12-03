@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Memos",
+    "description": "Publish Markdown documents from the conversation to a self-hosted Memos instance: a 「Memos」 button on every delivered-file card, a document-preview toolbar button, and the memos_send agent tool."
+  }
+}
